@@ -1,0 +1,21 @@
+# dependencias
+node_modules/
+
+# build de next.js
+.next/
+out/
+
+# variables de entorno (nunca subir al repo)
+.env
+.env.local
+.env*.local
+
+# configuracion del editor / claude code
+.claude/
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
